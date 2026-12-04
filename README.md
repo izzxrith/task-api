@@ -132,16 +132,6 @@ This project is an ongoing learning exercise. Areas I am practising include:
 - TypeScript with Node.js
 - Working with Git and GitHub
 
-## Planned Improvements
-
-- [ ] Complete project CRUD endpoints
-- [ ] Integrate request validation middleware
-- [ ] Add pagination and filtering
-- [ ] Implement persistent database storage
-- [ ] Add authentication and authorization
-- [ ] Write unit and integration tests
-- [ ] Add API documentation with Swagger
-- [ ] Dockerize the application
 
 ## Author
 
